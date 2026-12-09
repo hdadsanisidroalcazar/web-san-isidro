@@ -1,11 +1,7 @@
 ---
 title: Hazte Hermano
-subtitle: >-
-  Solicitud para hacerse hermano de la Hermandad de San Isidro Labrador de
-  Alcázar de San Juan
-descargar: >-
-  Rellena el siguiente formulario o si lo prefieres puedes descargarlo y
-  entregarlo a cualquier miembro de la Junta de Gobierno.
+subtitle: Solicitud para hacerse hermano de la Hermandad de San Isidro Labrador de Alcázar de San Juan
+descargar: Rellena el siguiente formulario o si lo prefieres puedes descargarlo y entregarlo a cualquier miembro de la Junta de Gobierno.
 dni: DNI
 nombre: Nombre
 primerapellido: Primer Apellido
@@ -25,20 +21,14 @@ provinciabaustismo: Provincia de Bautismo
 menores: Autorización para menores de edad
 padremenor: Nombre y Apellidos del padre/madre/tutor como representante legal
 dnimenor: DNI representante legal
-titleavalista: >-
-  Avalado por lo siguientes hermanos: (indicar dos hermanos que le avalen, en
-  caso de no conocer a ninguno, dejarlo en blanco, ya que será avalado por
-  miembros de la Junta de Gobierno)
+titleavalista: 'Avalado por lo siguientes hermanos: (indicar dos hermanos que le avalen, en caso de no conocer a ninguno, dejarlo en blanco, ya que será avalado por miembros de la Junta de Gobierno)'
 hermano: Hermano
 comunicaciones: Acepto el envío de comunicaciones por parte de la Hermandad de San Isidro.
 aceptacion: Acepto la
 titlepago: Forma de pago de la cuota
-desciptionpago: >-
-  La cuota de hermano es de 5€ al año. Se puede abonar en metálico durante la
-  celebración de la festividades de Santa Águeda, Santa Apolonia y San Isidro
-  Labrador, o mediante bizum al número 09661.
+desciptionpago: 'La cuota de hermano es de 5€ al año. Se puede abonar en metálico durante la celebración de la festividades de Santa Águeda, Santa Apolonia y San Isidro Labrador.'
 metalico: Metalico
-bizum: 'Donación por Bizum al 09661 '
+bizum: ''
 enviar: Enviar solicitud
 titlePrivacidad: Política de privacidad
 ---
