@@ -26,9 +26,9 @@ hermano: Hermano
 comunicaciones: Acepto el envío de comunicaciones por parte de la Hermandad de San Isidro.
 aceptacion: Acepto la
 titlepago: Forma de pago de la cuota
-desciptionpago: 'La cuota de hermano es de 5€ al año. Se puede abonar en metálico durante la celebración de la festividades de Santa Águeda, Santa Apolonia y San Isidro Labrador.'
+desciptionpago: 'La cuota de hermano es de 5€ al año. Se puede abonar en metálico durante la celebración de la festividades de Santa Águeda, Santa Apolonia y San Isidro Labrador. También se puede hacer por Bizum (en este caso, contactar antes con la Junta de Gobierno a través del correo electrónico o teléfono)'
 metalico: Metalico
-bizum: Bizum (contactar antes con la Hermandad de San Isidro a través del teléfono o del correo electrónico)
+bizum: 'Bizum '
 enviar: Enviar solicitud
 titlePrivacidad: Política de privacidad
 ---
